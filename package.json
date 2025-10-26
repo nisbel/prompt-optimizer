@@ -1,0 +1,75 @@
+{
+  "name": "prompt-optimizer",
+  "displayName": "Prompt Optimizer",
+  "description": "AI-powered prompt optimization and refinement assistant for VS Code",
+  "version": "1.0.0",
+  "publisher": "dcms",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "AI",
+    "Chat"
+  ],
+  "keywords": [
+    "ai",
+    "prompt",
+    "optimization",
+    "copilot",
+    "chat"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "promptOptimizer.copyOptimizedPrompt",
+        "title": "Copy Optimized Prompt"
+      }
+    ],
+    "chatParticipants": [
+      {
+        "id": "promptOptimizer",
+        "name": "promptOptimizer",
+        "description": "Optimizes and refines your prompts for better AI interactions",
+        "isSticky": true,
+        "commands": [
+          {
+            "name": "analyze",
+            "description": "Analyze a prompt and suggest improvements"
+          },
+          {
+            "name": "optimize",
+            "description": "Optimize a prompt for a specific AI model"
+          },
+          {
+            "name": "format",
+            "description": "Format a prompt with better structure"
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.x",
+    "@types/vscode": "^1.90.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.56.0",
+    "typescript": "^5.3.0",
+    "@vscode/vsce": "^2.24.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nisbel/dcms_ui.git"
+  },
+  "license": "MIT"
+}

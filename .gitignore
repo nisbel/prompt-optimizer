@@ -1,0 +1,28 @@
+# Build output
+out
+*.js
+*.js.map
+!node_modules
+
+# Dependencies
+node_modules
+
+# Test artifacts
+.vscode-test/
+
+# Packaged extensions
+*.vsix
+
+# IDE settings (keep .vscode for shared configurations)
+# .vscode
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript cache
+*.tsbuildinfo
